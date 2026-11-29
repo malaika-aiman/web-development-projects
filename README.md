@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10152F,30:30245F,65:6551A6,100:BDA9ED&height=155&section=header&text=THE%20CREATIVE%20WEB&fontSize=36&fontColor=FFFFFF&animation=twinkling&fontAlignY=42" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3500&pause=1000&color=B49AE8&center=true&vCenter=true&width=600&lines=Make+Ideas+Click+on+Every+Screen." alt="Make Ideas Click on Every Screen" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10152F,35:30245F,70:6551A6,100:BDA9ED&height=150&section=header&text=THE%20CREATIVE%20WEB&fontSize=36&fontColor=FFFFFF&fontAlignY=45" width="100%" />
 
 <br/>
 
-A collection of my web development projects.
+**A collection of web experiences built through design, code and experimentation.**
+
+HTML · CSS · JavaScript · React
 
 [GitHub Profile](https://github.com/malaika-aiman)
 
@@ -15,103 +15,142 @@ A collection of my web development projects.
 
 ---
 
-### SELECTED WORK
+## SELECTED WORK
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=B49AE8&width=500&height=28&lines=01+%2F+Tech+Innovators+Summit&repeat=false" alt="Tech Innovators Summit"/></h3>
+A collection of 15 projects exploring responsive interfaces, interactive functionality and web design.
 
-An event landing page featuring speakers, schedules and registration.
+### 01 / Tech Innovators Summit
 
-`HTML5` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/01-Pro1/index.html) · [Source Code](./01-Pro1)
+An event website presenting speakers, schedules and registration information through a focused landing page.
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=9C91E8&width=550&height=28&lines=02+%2F+Event+%26+Task+Manager&repeat=false" alt="Event and Task Manager"/></h3>
+`HTML5` `CSS3`
 
-A full-stack dashboard for task organization and progress tracking.
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/01-Pro1/index.html) · [Source Code](./01-Pro1)
 
-`React` `Express.js` `Tailwind` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/02-Tech/project2.html) · [Source Code](./02-Tech)
+### 02 / Event & Task Manager
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=03+%2F+Study+Caf%C3%A9&repeat=false" alt="Study Cafe"/></h3>
+An interactive dashboard concept for organizing events, managing tasks and tracking progress.
 
-A student workspace with study routines and weekly planning.
+`React` `Express.js` `Tailwind CSS`
 
-`HTML` `CSS` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/03-StudyCafe/index.html) · [Source Code](./03-StudyCafe)
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/02-Tech/project2.html) · [Source Code](./02-Tech)
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=B49AE8&width=450&height=28&lines=04+%2F+Dream+Destinations&repeat=false" alt="Dream Destinations"/></h3>
+### 03 / Study Café
 
-A travel website presenting destinations and curated tour packages.
+A student-focused workspace designed around study routines and weekly planning.
 
-`HTML` `CSS` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/04-Travel/Travel.html) · [Source Code](./04-Travel)
+`HTML` `CSS`
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=9C91E8&width=450&height=28&lines=05+%2F+SAVORA+Restaurant&repeat=false" alt="SAVORA Restaurant"/></h3>
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/03-StudyCafe/index.html) · [Source Code](./03-StudyCafe)
 
-A restaurant website with a custom identity and menu showcase.
+### 04 / Dream Destinations
 
-`HTML` `CSS` · [Source Code](./05-SavoraRestaurant/Savora_Restaurant_Website)
+A travel website showcasing destinations and curated tour packages.
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=06+%2F+KicksX&repeat=false" alt="KicksX"/></h3>
+`HTML` `CSS`
 
-A sneaker storefront concept with product collections and shopping interactions.
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/04-Travel/Travel.html) · [Source Code](./04-Travel)
 
-`HTML` `CSS` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/06-Kicksx/kicksx.html) · [Source Code](./06-Kicksx)
+### 05 / SAVORA Restaurant
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=B49AE8&width=450&height=28&lines=07+%2F+Nestora&repeat=false" alt="Nestora"/></h3>
+A restaurant website built around a custom visual identity and menu presentation.
 
-A real estate platform featuring property listings and search filters.
+`HTML` `CSS`
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/07-RealEstate/nestore.html) · [Source Code](./07-RealEstate)
+[Source Code](./05-SavoraRestaurant/Savora_Restaurant_Website)
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=9C91E8&width=450&height=28&lines=08+%2F+JavaNova&repeat=false" alt="JavaNova"/></h3>
+### 06 / KicksX
 
-A Java learning platform with topic-based MCQs and instant feedback.
+A sneaker storefront concept featuring product collections and shopping interactions.
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/08-MCQS/index.html) · [Source Code](./08-MCQS)
+`HTML` `CSS`
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=09+%2F+Blush+Up&repeat=false" alt="Blush Up"/></h3>
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/06-Kicksx/kicksx.html) · [Source Code](./06-Kicksx)
 
-A beauty studio website with services, gallery and appointment booking.
+### 07 / Nestora
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/09-BlushUp/index.html) · [Source Code](./09-BlushUp)
+A real estate website presenting property listings and search functionality.
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=B49AE8&width=450&height=28&lines=10+%2F+Maison&repeat=false" alt="Maison"/></h3>
+`HTML` `CSS` `JavaScript`
 
-An online shopping experience for fashion and digital products.
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/07-RealEstate/nestore.html) · [Source Code](./07-RealEstate)
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/10-OnlineCourse/index.html) · [Source Code](./10-OnlineCourse)
+### 08 / JavaNova
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=9C91E8&width=450&height=28&lines=11+%2F+FITORA&repeat=false" alt="FITORA"/></h3>
+A Java learning platform with topic-based MCQs and interactive feedback.
 
-A fitness website featuring workout programs and membership plans.
+`HTML` `CSS` `JavaScript`
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/11-FITORA/index.html) · [Source Code](./11-FITORA)
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/08-MCQS/index.html) · [Source Code](./08-MCQS)
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=12+%2F+Brew+%26+Bloom&repeat=false" alt="Brew and Bloom"/></h3>
+### 09 / Blush Up
 
-A coffee shop website with an artisan menu and distinctive brand identity.
+A beauty studio website showcasing services, gallery and appointment booking.
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/12-BrewAndBloomCoffeeShop/Brew_and_Bloom/index.html) · [Source Code](./12-BrewAndBloomCoffeeShop/Brew_and_Bloom)
+`HTML` `CSS` `JavaScript`
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=B49AE8&width=450&height=28&lines=13+%2F+Medora&repeat=false" alt="Medora"/></h3>
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/09-BlushUp/index.html) · [Source Code](./09-BlushUp)
 
-A healthcare interface for hospital services and patient management.
+### 10 / Maison
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/13-MedoraHospitalManagement/Medora_Hospital/index.html) · [Source Code](./13-MedoraHospitalManagement/Medora_Hospital)
+An online shopping experience featuring fashion and digital products.
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=9C91E8&width=450&height=28&lines=14+%2F+VelvetCalc&repeat=false" alt="VelvetCalc"/></h3>
+`HTML` `CSS` `JavaScript`
+
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/10-OnlineCourse/index.html) · [Source Code](./10-OnlineCourse)
+
+### 11 / FITORA
+
+A fitness website showcasing workout programs and membership plans.
+
+`HTML` `CSS` `JavaScript`
+
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/11-FITORA/index.html) · [Source Code](./11-FITORA)
+
+### 12 / Brew & Bloom
+
+A coffee shop website with an artisan menu and distinctive brand presentation.
+
+`HTML` `CSS` `JavaScript`
+
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/12-BrewAndBloomCoffeeShop/Brew_and_Bloom/index.html) · [Source Code](./12-BrewAndBloomCoffeeShop/Brew_and_Bloom)
+
+### 13 / Medora
+
+A healthcare interface presenting hospital services and patient management concepts.
+
+`HTML` `CSS` `JavaScript`
+
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/13-MedoraHospitalManagement/Medora_Hospital/index.html) · [Source Code](./13-MedoraHospitalManagement/Medora_Hospital)
+
+### 14 / VelvetCalc
 
 A minimal calculator application with interactive functionality.
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/14-VelvetCalc/index.html) · [Source Code](./14-VelvetCalc)
+`HTML` `CSS` `JavaScript`
 
-<h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=15+%2F+PocketNotes&repeat=false" alt="PocketNotes"/></h3>
+[Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/14-VelvetCalc/index.html) · [Source Code](./14-VelvetCalc)
 
-A productivity project for organizing everyday notes and expenses.
+### 15 / PocketNotes
 
-`HTML` `CSS` `JavaScript` · [Source Code](./15-PocketNotes/pocket-notes-expense-tracker)
+A productivity project combining everyday notes and expense tracking.
+
+`HTML` `CSS` `JavaScript`
+
+[Source Code](./15-PocketNotes/pocket-notes-expense-tracker)
 
 ---
 
-### TECHNOLOGIES
+## TECHNOLOGIES
 
-`HTML5` &nbsp; `CSS3` &nbsp; `JavaScript` &nbsp;
+**Frontend Development**
+
+HTML5 · CSS3 · JavaScript
+
+**Additional Experience**
+
+React · Tailwind CSS · Express.js
+
 ---
 
 <div align="center">
@@ -120,6 +159,6 @@ A productivity project for organizing everyday notes and expenses.
 
 *Make Ideas Click on Every Screen.*
 
-[GitHub](https://github.com/malaika-aiman)
+[GitHub Profile](https://github.com/malaika-aiman)
 
 </div>
