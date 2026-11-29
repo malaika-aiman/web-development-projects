@@ -81,7 +81,7 @@ An online shopping experience for fashion and digital products.
 
 A fitness website featuring workout programs and membership plans.
 
-`HTML` `CSS` `JavaScript` · [Live Demo ↗]([https://malaika-aiman.github.io/web-development-projects/11-FITORA/index.html](https://malaika-aiman.github.io/web-development-projects/11-FITORA/index.html) · [Source Code](./11-FITORA)
+`HTML` `CSS` `JavaScript` · [Live Demo ↗](https://malaika-aiman.github.io/web-development-projects/11-FITORA/index.html) · [Source Code](./11-FITORA)
 
 <h3><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=1800&pause=999999&color=C0A4EA&width=450&height=28&lines=12+%2F+Brew+%26+Bloom&repeat=false" alt="Brew and Bloom"/></h3>
 
