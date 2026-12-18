@@ -1,6 +1,4 @@
-Yeh lo, Medora ka `style.css` bhi bilkul wahi values aur rules ke saath clean aur readable format mein kar diya hai:
 
-```css
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
